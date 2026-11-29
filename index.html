@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#211b16" />
+    <meta name="description" content="Берёзовые и хвойные дрова с доставкой по Мариинску. Заказ по телефону." />
+    <title>Дрова в Мариинске — доставка по городу</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Дрова Мариинск, на главную">
+        <span class="brand-mark" aria-hidden="true">Д</span>
+        <span>ДРОВА <small>МАРИИНСК</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="top-call" href="tel:+79617096565"><span>Позвонить</span><strong>+7 961 709-65-65</strong></a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="kicker"><span></span> ДОСТАВКА ПО МАРИИНСКУ</p>
+          <h1>Тепло начинается<br />с хороших <em>дров.</em></h1>
+          <p class="hero-intro">Берёзовые и хвойные дрова с доставкой по городу. Подберём машину под ваш объём и привезём по адресу.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#catalog">Выбрать дрова <span>↓</span></a>
+            <a class="hero-phone" href="tel:+79617096565">Или позвоните <strong>+7 961 709-65-65</strong></a>
+          </div>
+          <div class="hero-note"><span class="note-icon">⌂</span><span>Работаем в Мариинске<br /><strong>ул. Набережная, 183</strong></span></div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Аккуратно сложенные берёзовые дрова">
+          <div class="art-stamp"><span>СВОИ</span><b>ДРОВА</b><span>С ДОСТАВКОЙ</span></div>
+          <div class="art-caption">НАТУРАЛЬНОЕ ТЕПЛО · МАРИИНСК</div>
+        </div>
+        <div class="hero-bottom"><span>ДРОВА ДЛЯ ДОМА, БАНИ И ДАЧИ</span><span>КЕМЕРОВСКАЯ ОБЛАСТЬ <b>↘</b></span></div>
+      </section>
+
+      <section class="catalog-section section-wrap" id="catalog">
+        <div class="section-heading">
+          <div><p class="section-kicker">ПРОСТО ВЫБРАТЬ</p><h2>Наши дрова</h2></div>
+          <p>Цены указаны с доставкой по Мариинску.<br />Позвоните — поможем определиться.</p>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="delivery-band" id="delivery">
+        <div class="delivery-inner">
+          <div class="delivery-number">01 <span>—</span></div>
+          <div class="delivery-copy"><p class="section-kicker">ДОСТАВИМ ПО ГОРОДУ</p><h2>Дрова уже в пути.</h2><p>КамАЗ — для большого запаса. Газель — если нужно поменьше. Позвоните, согласуем удобное время и адрес.</p></div>
+          <a class="button button-outline" href="tel:+79617096565">Обсудить доставку <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap" id="contacts">
+        <div class="contact-copy"><p class="section-kicker">МЫ НА СВЯЗИ</p><h2>Нужны дрова?<br /><em>Звоните.</em></h2><p>Ответим на вопросы и поможем выбрать машину под ваши задачи.</p></div>
+        <div class="contact-card"><span class="contact-label">ЗАКАЗ И КОНСУЛЬТАЦИЯ</span><a class="contact-number" href="tel:+79617096565">+7 961 709-65-65</a><span class="contact-address">Мариинск, ул. Набережная, 183</span><a class="button button-dark" href="tel:+79617096565">Позвонить сейчас <span>↗</span></a></div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">Д</span><span>ДРОВА <small>МАРИИНСК</small></span></a><span>Дрова с доставкой по Мариинску</span><button class="admin-open" id="admin-open" type="button">Управление</button></footer>
+    <a class="floating-call" href="tel:+79617096565" aria-label="Позвонить по номеру +7 961 709-65-65"><span class="call-icon" aria-hidden="true">☎</span><span>Позвонить <strong>+7 961 709-65-65</strong></span></a>
+
+    <dialog class="admin-dialog" id="admin-dialog" aria-labelledby="admin-title">
+      <form method="dialog" class="dialog-close-row"><span class="section-kicker">РЕДАКТИРОВАНИЕ САЙТА</span><button class="icon-button" aria-label="Закрыть окно">×</button></form>
+      <div class="admin-content">
+        <h2 id="admin-title">Панель управления</h2>
+        <p class="admin-hint">Изменения сохраняются в этом браузере. Для публикации правок для всех посетителей понадобится подключить серверное хранилище.</p>
+        <div id="admin-products" class="admin-products"></div>
+        <button class="button button-dark admin-add" id="add-product" type="button">+ Добавить дрова</button>
+        <div class="admin-actions"><button class="button button-save" id="save-products" type="button">Сохранить изменения</button><button class="reset-button" id="reset-products" type="button">Сбросить к исходным ценам</button><button class="reset-button" id="change-password" type="button">Изменить пароль</button></div>
+        <p class="save-status" id="save-status" role="status"></p>
+      </div>
+    </dialog>
+    <dialog class="admin-dialog auth-dialog" id="auth-dialog" aria-labelledby="auth-title">
+      <form method="dialog" class="dialog-close-row"><span class="section-kicker">ДОСТУП ВЛАДЕЛЬЦА</span><button class="icon-button" aria-label="Закрыть окно">×</button></form>
+      <form class="auth-content" id="auth-form">
+        <h2 id="auth-title">Вход в управление</h2>
+        <p class="admin-hint" id="auth-hint">Введите пароль владельца, чтобы редактировать каталог.</p>
+        <label class="auth-field" id="current-password-wrap">Пароль<input id="current-password" type="password" autocomplete="current-password" /></label>
+        <label class="auth-field" id="new-password-wrap" hidden>Новый пароль<input id="new-password" type="password" autocomplete="new-password" minlength="8" /></label>
+        <label class="auth-field" id="confirm-password-wrap" hidden>Повторите новый пароль<input id="confirm-password" type="password" autocomplete="new-password" minlength="8" /></label>
+        <p class="auth-error" id="auth-error" role="alert"></p>
+        <div class="auth-actions"><button class="button button-save" id="auth-submit" type="submit">Продолжить</button><button class="reset-button" id="auth-cancel" type="button">Отмена</button></div>
+      </form>
+    </dialog>
+    <script src="game.js"></script>
+  </body>
+</html>
