@@ -174,7 +174,7 @@ h1, h2 { margin: 0; font-family: Manrope, Arial, sans-serif; font-weight: 600; l
   .contact-number { font-size: clamp(25px, 7vw, 34px); }
   .footer { flex-wrap: wrap; padding-right: 20px; padding-left: 20px; }
   .footer > span { order: 3; width: 100%; }
-  .floating-call { right: 14px; bottom: max(14px, env(safe-area-inset-bottom)); padding-right: 13px; }
+  .floating-call { top: max(14px, env(safe-area-inset-top)); right: auto; bottom: auto; left: 14px; padding-right: 13px; }
 }
 @media (max-width: 380px) {
   .top-call strong { font-size: 11px; }
